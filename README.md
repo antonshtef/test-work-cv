@@ -3,7 +3,7 @@
 
 ## [Demo](https://antonshtef.github.io/test-work-cv/)
 
-## 📌 Overview
+## Overview
 This project is a test assignment for the **Junior React Developer** position.  
 The application is a responsive A4 CV viewer with a feedback system that allows users to leave comments, which are persisted using the browser’s Local Storage.
 
@@ -11,7 +11,7 @@ The main focus of this task is clean component architecture, **SCSS styled with 
 
 ---
 
-## 🧠 Task Description
+## Task Description
 
 ### Task 1: A4 CV Layout
 - Recreate the provided CV design in a professional A4 layout
@@ -28,7 +28,7 @@ The main focus of this task is clean component architecture, **SCSS styled with 
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 - React (Functional Components)
 - React Hooks (`useState`, `useEffect`)
 - SCSS
@@ -37,7 +37,7 @@ The main focus of this task is clean component architecture, **SCSS styled with 
 
 ---
 
-## ⚙️ Installation & Run
+## Installation & Run
 
 ```bash
 npm install
