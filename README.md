@@ -1,6 +1,8 @@
 # Junior React Developer Assessment  
 ## CV Portfolio & Feedback Tool
 
+## [Demo](https://antonshtef.github.io/test-work-cv/)
+
 ## 📌 Overview
 This project is a test assignment for the **Junior React Developer** position.  
 The application is a responsive A4 CV viewer with a feedback system that allows users to leave comments, which are persisted using the browser’s Local Storage.
