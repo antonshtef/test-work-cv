@@ -1,0 +1,118 @@
+@use '../../styles/variables' as v;
+
+.cv-layout {
+  padding: 2rem;
+  max-width: 800px;
+  flex: 1;
+  background: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  @media (max-width: 900px) {
+    margin: v.$spacing-md;
+    padding: v.$spacing-md;
+  }
+
+  @media (max-width: 600px) {
+    max-width: 100%;
+    padding: v.$spacing-sm;
+    font-size: 0.9rem;
+  }
+}
+
+.cv-header {
+  &__name {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: v.$spacing-md;
+  }
+
+  &__contact {
+    font-size: 0.875rem;
+    text-align: center;
+  }
+}
+
+.cv-section {
+  width: 100%;
+
+  &__title {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: v.$spacing-sm;
+  }
+
+  &__line {
+    width: 100%;
+    display: block;
+    height: 2px;
+    background-color: black;
+    margin-bottom: v.$spacing-md;
+  }
+}
+
+.cv-card {
+  width: 100%;
+  margin-bottom: v.$spacing-md;
+  display: grid;
+  grid-template-columns: 120px 1fr 120px;
+  gap: v.$spacing-md;
+  align-items: start;
+
+  &__extracurricular {
+    grid-template-columns: 120px 1fr;
+  }
+
+  &__skills {
+    grid-template-columns: 120px 1fr;
+  }
+
+  &__title {
+    margin-bottom: 0.625rem;
+  }
+
+  &__center {
+    display: flex;
+    flex-direction: column;
+    gap: v.$spacing-sm;
+  }
+
+  &__period {
+    font-size: 0.875rem;
+  }
+
+  &__role {
+    font-weight: bold;
+  }
+
+  &__details {
+    padding-left: v.$spacing-md;
+    font-size: 0.875rem;
+  }
+
+  &__location {
+    text-align: right;
+    font-size: 0.875rem;
+  }
+}
+
+.review-button {
+  display: flex;
+  justify-content: center;
+  width: 100px;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: v.$spacing-md;
+
+  &:hover {
+    background: #218838;
+  }
+}
+

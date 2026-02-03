@@ -1,0 +1,49 @@
+@use '../../styles/variables' as v;
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__content {
+    background: v.$col-white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: v.$spacing-md;
+  }
+
+  &__textarea {
+    width: 100%;
+    min-height: 100px;
+    padding:  v.$spacing-sm;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: inherit;
+  }
+
+  button {
+    padding:  v.$spacing-sm v.$spacing-md;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:first-of-type {
+      background: #007bff;
+      color: v.$col-white;
+    }
+
+    &:last-of-type {
+      background: #ccc;
+    }
+  }
+}
